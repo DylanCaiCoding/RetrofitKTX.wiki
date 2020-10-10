@@ -15,7 +15,7 @@ dependencies {
 
 ## 初始化
 
-初始化是非必要的，以下是常用配置：
+初始化是非必要的，以下是可选的常用配置：
 
 ```kotlin
 initRetrofit {
@@ -42,7 +42,7 @@ initRetrofit {
 
 ```kotlin
 initRetrofit {
-  // 其它配置
+  ...
   okHttpClientBuilder {
     sslSocketFactory(sslSocketFactory)
   }
