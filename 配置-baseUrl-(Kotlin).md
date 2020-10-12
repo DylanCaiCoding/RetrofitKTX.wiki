@@ -52,9 +52,7 @@ val domains = mutableMapOf("wanandroid" to "https://www.wanandroid.com")
 ```kotlin
 initRetrofit {
   ...
-  okHttpClientBuilder {
-    putDomains(domains)
-  }
+  putDomains(domains)
 }
 ```
 
