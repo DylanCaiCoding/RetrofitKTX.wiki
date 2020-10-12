@@ -71,7 +71,7 @@ RetrofitHelper.getDefault()
 ```java
 @Headers(Domain.DOMAIN_HEADER + "wanandroid")
 @GET("/article/list/{page}/json")
-Single<String> geArticleList(@Path(value = "page") page: Int);
+Single<String> geArticleList(@Path(value = "page") int page);
 ```
 
 上述的完成后，该请求的 baseUrl 就会使用代号所对应的地址，那么我们只需修改 map 的值，即可做到动态域名。例如：
