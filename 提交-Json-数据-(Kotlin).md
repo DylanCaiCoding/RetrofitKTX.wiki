@@ -24,6 +24,6 @@ data class UserForm(val username: String, val pwd: String)
 
 ```kotlin
 val userForm = UserForm(username, pwd)
-api.login(jsonBodyOf(userForm.toJsonBody())
+api.login(userForm.toJsonBody())
   ...
 ```
