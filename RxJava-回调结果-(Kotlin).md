@@ -22,13 +22,11 @@ initRetrofit {
 ```kotlin
 class LoadingDialog(private val fragmentActivity: FragmentActivity) : DialogFragment(), RequestLoading {
   override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
-    return activity?.let {
-      Dialog(it, R.style.DialogTheme).apply {
-        setContentView(R.layout.dialog_loading)
-        setCancelable(false)
-        window?.setLayout(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
-      }
-    } ?: throw IllegalStateException("Activity cannot be null")
+    return AlertDialog.Builder(fragmentActivity)
+        .setTitle("loading")
+        .setMessage("wait a minute...")
+        .setCancelable(false)
+        .create()
   }
 
   override fun show(isLoading: Boolean) {
