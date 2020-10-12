@@ -10,4 +10,4 @@
 
 ### [持久化 cookie](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/持久化-cookie-(Kotlin))
 
-### [处理后台的骚数据](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/处理后台的骚数据-(Kotlin))
+### [处理后台的骚数据](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/处理后台的骚数据)
