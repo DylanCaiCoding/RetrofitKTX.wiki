@@ -5,11 +5,12 @@ Kotlin | [Java](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/%E5%BC%80%
 
 ```gradle
 dependencies {
-  implementation 'com.dylanc:retrofit-helper-core:1.2.0-rc2'
-  kapt 'com.dylanc:retrofit-helper-compiler:1.2.0-rc2'
+  implementation 'com.dylanc:retrofit-helper-core:1.2.0'
+  kapt 'com.dylanc:retrofit-helper-compiler:1.2.0'
   // 可选
-  implementation 'com.dylanc:retrofit-helper-rxjava:1.2.0-rc2'
-  implementation 'com.dylanc:retrofit-helper-coroutines:1.2.0-rc2'
+  implementation 'com.dylanc:retrofit-helper-coroutines:1.2.0'
+  implementation 'com.dylanc:retrofit-helper-rxjava:1.2.0'
+  implementation 'com.dylanc:retrofit-helper-autodispose:1.2.0'
 }
 ```
 
@@ -19,12 +20,16 @@ dependencies {
 
 ```kotlin
 initRetrofit {
+  debug(BuildConfig.DEBUG)
   addHeader("key", "value")
-  cache(File(getCacheDir(), "response"), 10 * 1024 * 1024) {
-    cacheControl{
-      maxAge(10, TimeUnit.MINUTES)
+  cache(File(cacheDir, "response"), 10 * 1024 * 1024) { // 缓存策略
+    if (!NetworkUtils.isAvailable()) {
+      cacheControl { maxAge(1, TimeUnit.DAYS) } // 比如在网络不可用时取一天内的缓存
+    } else {
+      null
     }
   }
+  addHttpLog { Log.d("http", it) }  // 开启了 debug 模式才会打印
   connectTimeout(15)
   writeTimeout(15)
   readTimeout(15)
@@ -38,7 +43,7 @@ initRetrofit {
 }
 ```
 
-如果上述提供的常用配置方法还不满足需求，可以配置 OkHttpClientBuilder 和 RetrofitBuilder 达到所需的效果，比如：
+如果上述提供的常用配置方法还不满足需求，可以直接对 OkHttpClientBuilder 和 RetrofitBuilder 进行配置，比如：
 
 ```kotlin
 initRetrofit {
@@ -50,4 +55,12 @@ initRetrofit {
     validateEagerly(false)
   }
 }
+```
+
+## 混淆
+
+如果开启了混淆，增加以下配置：
+
+```
+-keep class com.dylanc.retrofit.helper.*{*;}
 ```
