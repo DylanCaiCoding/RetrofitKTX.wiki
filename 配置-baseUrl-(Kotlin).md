@@ -25,9 +25,9 @@ initRetrofit {
 }
 ```
 
-## 多域名
+## 静态多域名
 
-在接口类增加 `@ApiUrl` 注解来修改该类请求的 baseUrl，例如：
+在接口类增加 `@ApiUrl` 注解来修改该类所有请求方法的 baseUrl，例如：
 
 ```kotlin
 @ApiUrl("https://gank.io")
@@ -39,24 +39,7 @@ interface GankApi{
 
 ## 动态域名
 
-在运行时请求的 baseUrl 会变，这个需求相对较少，通常只是不同域名，不需要运行时改变。所以本库将该功能移除了，但是代码仍有保留，有需要可以拷贝 [DomainsInterceptor](https://github.com/DylanCaiCoding/RetrofitHelper/blob/master/app/src/main/java/com/dylanc/retrofit/helper/sample/network/DomainsInterceptor.kt) 文件来使用。
-
-接下来讲下用法，创建一个 map 来管理动态的地址，用代号+地址的方式保存，例如：
-
-```kotlin
-val domains = mutableMapOf("wanandroid" to "https://www.wanandroid.com")
-```
-
-初始化时调用 putDomains 方法，传入该 map，例如：
-
-```kotlin
-initRetrofit {
-  ...
-  putDomains(domains)
-}
-```
-
-在请求的方法增加一个 `DOMAIN_HEADER` + 代号的 header，例如：
+在请求的方法增加一个 `DOMAIN_HEADER` + 域名代号的 header，例如：
 
 ```kotlin
 @Headers(DOMAIN_HEADER + "wanandroid")
@@ -64,8 +47,15 @@ initRetrofit {
 fun geArticleList(@Path(value = "page") page: Int): Single<String>
 ```
 
-上述的完成后，该请求的 baseUrl 就会使用代号所对应的地址，那么我们只需修改 map 的值，即可做到动态域名。例如：
+在一个地址常量增加 `@Domain` 注解并传入上面的域名代号，上述请求的 baseUrl 就会使用代号所对应的地址，例如：
 
 ```kotlin
-domains["wanandroid"] = "https://www.wanandroid2.com"
+@Domain("wanandroid")
+const val WAN_ANDROID_URL = "https://www.wanandroid.com"
+```
+
+在运行时想动态修改域名，只需修改 retrofitDomains 中对应代号的值即可。例如：
+
+```kotlin
+retrofitDomains["wanandroid"] = "https://www.wanandroid.com/v2"
 ```
