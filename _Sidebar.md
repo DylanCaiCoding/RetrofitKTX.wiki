@@ -4,7 +4,7 @@
 
 [配置 baseUrl](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/配置-baseUrl-(Kotlin))
 
-[管理 header](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/配置-baseUrl-(Kotlin))
+[添加 header](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/添加-header-(Kotlin))
 
 [RxJava 回调结果](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/RxJava-回调结果-(Kotlin))
 
@@ -21,6 +21,8 @@
 [开始上手](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/开始上手-(Java))
 
 [配置 baseUrl](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/配置-baseUrl-(Java))
+
+[添加 header](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/添加-header-(Kotlin))
 
 [RxJava 回调结果](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/RxJava-回调结果-(Java))
 
