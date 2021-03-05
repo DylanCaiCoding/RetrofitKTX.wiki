@@ -2,9 +2,9 @@
 
 [开始上手](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/开始上手-(Kotlin))
 
-[配置 baseUrl](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/配置-baseUrl-(Kotlin))
+[管理 baseUrl](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/配置-baseUrl-(Kotlin))
 
-[添加 header](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/添加-header-(Kotlin))
+[管理 header](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/添加-header-(Kotlin))
 
 [缓存策略](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/缓存策略-(Kotlin))
 
@@ -24,9 +24,9 @@
 
 [开始上手](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/开始上手-(Java))
 
-[配置 baseUrl](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/配置-baseUrl-(Java))
+[管理 baseUrl](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/配置-baseUrl-(Java))
 
-[添加 header](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/添加-header-(Java))
+[管理 header](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/添加-header-(Java))
 
 [缓存策略](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/缓存策略-(Java))
 
