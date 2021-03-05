@@ -16,9 +16,11 @@
 
 [发起请求（协程）](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/协程回调结果)
 
-[处理后台的骚数据](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/处理后台的骚数据-(Kotlin))
-
 [监听上传下载进度](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/监听上传下载进度-(Kotlin))
+
+[统一错误处理](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/统一错误处理-(Kotlin))
+
+[处理后台的骚数据](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/处理后台的骚数据-(Kotlin))
 
 ## Java
 
@@ -36,9 +38,11 @@
 
 [发起请求（RxJava）](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/RxJava-回调结果-(Java))
 
-[处理后台的骚数据](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/处理后台的骚数据-(Java))
-
 [监听上传下载进度](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/监听上传下载进度-(Java))
+
+[统一错误处理](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/统一错误处理-(Java))
+
+[处理后台的骚数据](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/处理后台的骚数据-(Java))
 
 ## 其它
 
