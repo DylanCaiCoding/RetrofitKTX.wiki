@@ -42,7 +42,7 @@ interface GankApi{
 在请求的方法增加一个 `DOMAIN_HEADER` + 域名代号的 header，例如：
 
 ```kotlin
-@Headers(DOMAIN_HEADER + "wanandroid")
+@DomainName("wanandroid")
 @GET("/article/list/{page}/json")
 fun geArticleList(@Path(value = "page") page: Int): Single<String>
 ```
@@ -50,7 +50,7 @@ fun geArticleList(@Path(value = "page") page: Int): Single<String>
 在一个地址常量增加 `@Domain` 注解并传入上面的域名代号，上述请求的 baseUrl 就会使用代号所对应的地址，例如：
 
 ```kotlin
-@Domain("wanandroid")
+@DomainUrl("wanandroid")
 const val WAN_ANDROID_URL = "https://www.wanandroid.com"
 ```
 
