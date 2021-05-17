@@ -39,7 +39,7 @@ interface GankApi{
 
 ## 动态域名
 
-在请求的方法增加一个 `DOMAIN_HEADER` + 域名代号的 header，例如：
+在请求的方法增加 `DomainName`注解，为该请求标注一个域名代号，例如：
 
 ```kotlin
 @DomainName("wanandroid")
@@ -47,7 +47,7 @@ interface GankApi{
 fun geArticleList(@Path(value = "page") page: Int): Single<String>
 ```
 
-在一个地址常量增加 `@Domain` 注解并传入上面的域名代号，上述请求的 baseUrl 就会使用代号所对应的地址，例如：
+在一个地址常量增加 `@DomainUrl` 注解并传入上面的域名代号，可修改该域名代号的默认地址，例如：
 
 ```kotlin
 @DomainUrl("wanandroid")
