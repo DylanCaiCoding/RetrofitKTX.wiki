@@ -2,15 +2,14 @@ Kotlin | [Java](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/%E5%BC%80%
 
 ## 添加依赖
 
-
 ```gradle
 dependencies {
-  implementation 'com.dylanc:retrofit-helper-core:1.2.0'
-  kapt 'com.dylanc:retrofit-helper-compiler:1.2.0'
+  implementation 'com.github.DylanCaiCoding.RetrofitHelper:retrofithelper-core:2.0.0-alpha'
+  kapt 'com.github.DylanCaiCoding.RetrofitHelper:retrofithelper-compiler:2.0.0-alpha'
   // 可选
-  implementation 'com.dylanc:retrofit-helper-coroutines:1.2.0'
-  implementation 'com.dylanc:retrofit-helper-rxjava:1.2.0'
-  implementation 'com.dylanc:retrofit-helper-autodispose:1.2.0'
+  implementation 'com.github.DylanCaiCoding.RetrofitHelper:retrofithelper-coroutines:2.0.0-alpha'
+  implementation 'com.github.DylanCaiCoding.RetrofitHelper:retrofithelper-rxjava:2.0.0-alpha'
+  implementation 'com.github.DylanCaiCoding.RetrofitHelper:retrofithelper-autodispose:2.0.0-alpha'
 }
 ```
 
@@ -55,12 +54,4 @@ initRetrofit {
     validateEagerly(false)
   }
 }
-```
-
-## 混淆
-
-如果开启了混淆，增加以下配置：
-
-```
--keep class com.dylanc.retrofit.helper.*{*;}
 ```
