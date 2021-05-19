@@ -46,6 +46,8 @@
 
 ## 其它
 
+[适配已有项目](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/适配已有项目)
+
 [注解含义](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/注解含义)
 
 [Q&A](https://github.com/DylanCaiCoding/RetrofitHelper/wiki/Q&A)
